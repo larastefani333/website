@@ -1,6 +1,8 @@
 function BodyMain() {
     return (
-        <h1>Body</h1>
+        <div className="border-2 border-red-500">
+            <h1>Header</h1>
+        </div>
     );
 }
 
